@@ -1,6 +1,3 @@
-# Croow
-Image&amp;Search
-
 
 // ==========================================
 // CROOW SYNTAX
