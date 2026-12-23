@@ -29,7 +29,6 @@
 0x59 === 89 === Y
 0x5A === 90 === Z
 
-// 2. Çekirdek Köprüler ve Simetri Yasaları (Bridges & Folds)
 M - 9 => D
 41 == A , 4D == M => 4D - 9 == D == 44
 4D == 444 => 404 == D , D == (101 * 4)
